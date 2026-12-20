@@ -1,0 +1,4 @@
+<resources>
+    <string name="accessibility_service_label">PandoraX Auto Touch</string>
+    <string name="accessibility_service_description">Performs only the taps and swipes you configure while a visible floating control is shown. A screenshot is captured only when you triple-tap the control and is saved to Pictures/PandoraX.</string>
+</resources>
